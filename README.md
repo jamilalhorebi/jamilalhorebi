@@ -1,16 +1,14 @@
-## Hi there 👋
+Jamil T. Alhorebi
+Senior Project Manager | Riyadh, Saudi Arabia
 
-<!--
-**jamilalhorebi/jamilalhorebi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Experienced Project Manager with over two decades of expertise in construction and Giga-Project delivery. Currently focused on large-scale infrastructure and urban development within the Kingdom’s Vision 2030 framework.
 
-Here are some ideas to get you started:
+Core Expertise:
+Giga-Project Lifecycle Management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Strategic Infrastructure Oversight
+
+Stakeholder Engagement & Risk Mitigation
+
+[Read my Project Management Insights on Medium] https://medium.com/@jamiltalhorebi
+[View my Professional Bio on About.me] https://about.me/jamilalhorebi
